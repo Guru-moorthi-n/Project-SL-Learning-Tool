@@ -1,0 +1,131 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    height: 80vh;
+}
+
+#asl {
+    background-color: #393E46;
+    margin: 0px 1% 0px 5%;
+}
+
+#isl {
+    background-color: #393E46;
+    margin: 0px 5% 0px 1%;
+}
+
+.Slbtn {
+    color: #222831;
+    background-color: #EEEEEE;
+    font-size: large;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+    margin-top: 5%;
+    height: 40px;
+    border-radius: 10px;
+    box-shadow: 3px 3px #00ADB5;
+
+    transition-property: transform;
+    transition-duration: 0.5s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.slImag {
+    border-radius: 5px;
+    box-shadow: 10px 10px;
+}
+
+/* Styles for Mobile Screens */
+@media (max-width: 600px) {
+    h1 {
+        font-size: larger;
+    }
+
+    h4 {
+        font-size: smaller;
+    }
+
+    h3 {
+        font-size: small;
+    }
+
+    #asl {
+        margin: 0px 2% 2% 2%;
+    }
+
+    #isl {
+        margin: 0px 2% 0px 2%;
+    }
+
+    .slImag {
+        height: 200px;
+        width: 85%;
+    }
+
+    .Slbtn {
+        color: #222831;
+        background-color: #EEEEEE;
+        font-size: small;
+        font-weight: bold;
+        font-family: "Montserrat", sans-serif;
+        margin-top: 5%;
+        height: 35px;
+        border-radius: 10px;
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 10px;
+    }
+}
+
+/* Btn Press Animation */
+.pressed {
+    box-shadow: 0 3px 4px 0 #DBEDF3;
+    opacity: 0.5;
+}
+
+/* Btn Hover Animation */
+.Slbtn:hover {
+    background-color: #00ADB5;
+    color: #EEEEEE;
+    box-shadow: 3px 3px rgb(252, 232, 212);
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+
+/* Welcome text animation */
+h1 {
+    /* animation: fadeInUp 1s ease-out; */
+    animation-name: fadeInUp;
+    animation-duration: 1s;
+    animation-timing-function: ease-out;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-direction: alternate;
+    animation-fill-mode: both;
+    animation-play-state: running;
+}
+
+@keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+}

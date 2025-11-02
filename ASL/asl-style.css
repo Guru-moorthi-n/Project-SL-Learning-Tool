@@ -1,0 +1,128 @@
+body {
+    background-color: #222831;
+}
+
+#topTxt {
+    color: #00ADB5;
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.Topic {
+    color: #EEEEEE;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin-top: 5px;
+}
+
+
+/* Styles for A to Z buttons and Animation */
+.alphaItmes {
+    color: #222831;
+    background-color: rgb(252, 232, 212);
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+    border-radius: 10px;
+    box-shadow: 3px 3px #00ADB5;
+
+    transition-property: transform;
+    transition-duration: 0.4s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.alphaItmes:hover {
+    cursor: pointer;
+    transform: scale(1.15);
+    background-color: #00ADB5;
+    color: #EEEEEE;
+    box-shadow: 3px 3px rgb(252, 232, 212);
+}
+
+/* Btn Press Animation */
+.pressed {
+    background-color: black;
+    box-shadow: 3px 3px white;
+    opacity: 0.5;
+}
+
+.grid-container1 {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    grid-template-rows: 30px 30px 30px;
+    row-gap: 20px;
+    column-gap: 20px;
+}
+
+
+.grid-container2 {
+    color: white;
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+}
+
+.CateBtns {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.Cate {
+    transition-property: transform;
+    transition-duration: 0.5s;
+    transition-timing-function: ease;
+}
+
+.Cate:hover {
+    transform: scale(1.1);
+    background-color: #00ADB5;
+    box-shadow: 10px 10px #EEEEEE;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+h2 {
+    color: #EEEEEE;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+/* ------------------------------------------------------------------- */
+
+/* Style for Mobile Screens */
+@media (max-width: 1024px) {
+    #topTxt {
+        font-size: large;
+    }
+
+    .Topic {
+        font-size: medium;
+    }
+
+    .grid-container1 {
+        display: grid;
+        grid-template-columns: repeat(9, 1fr);
+        grid-template-rows: 20px 20px 20px;
+        gap: 10px;
+    }
+
+    .grid-container2 {
+        color: white;
+        text-align: center;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(5, 1fr);
+        gap: 10px;
+    }
+
+    .Imges {
+        height: 100px;
+    }
+}
+

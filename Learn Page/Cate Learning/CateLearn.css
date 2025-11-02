@@ -1,0 +1,618 @@
+body {
+    background-color: #222831;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    text-align: center;
+}
+
+#PageHead {
+    color: #00ADB5;
+}
+
+.NumItmes {
+    box-shadow: 2px 2px 2px 2px #EEEEEE;
+    border-radius: 10px;
+
+    transition-property: transform;
+    transition-duration: 0.5s;
+    transition-timing-function: ease;
+}
+
+.NumItmes:hover {
+    transform: scale(1.02);
+    cursor: pointer;
+    box-shadow: 5px 5px 5px 5px #00ADB5;
+}
+
+.NumImgs {
+    width: auto;
+    height: 300px;
+}
+
+/* Btn Press Animation */
+.pressed {
+    background-color: black;
+    box-shadow: 3px 3px white;
+    opacity: 0.5;
+}
+
+/* ------------------------------------------------ */
+/* Grid Styles for Numbers */
+.grid-container1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-content: center;
+    gap: 20px;
+}
+
+@media(max-width: 1024px) {
+    .grid-container1 {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(4, 1fr);
+        gap: 10px;
+    }
+
+    .NumItmes {
+        width: auto;
+        height: 200px;
+        margin-left: 2%;
+        margin-right: 2%;
+    }
+
+    .NumImgs {
+        width: auto;
+        height: 200px;
+    }
+
+}
+
+
+/* -------------------------------------------------- */
+/* Grid Styles for Common Greetings */
+.grid-container2 {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 10px;
+    height: 85vh;
+    justify-content: center;
+    align-items: center;
+    font-size: large;
+}
+
+.cgItems {
+    font-weight: bold;
+    color: black;
+    background-color: #eeeeee69;
+    min-height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+
+    transition-property: transform;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+}
+
+.cgItems:hover {
+    background-color: #00ADB5;
+    cursor: pointer;
+    color: #EEEEEE;
+
+    transform: scale(1.05);
+}
+
+@media(max-width: 1024px) {
+    .grid-container2 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(10, 1fr);
+        gap: 10px;
+    }
+}
+
+/* ----------------------------------------------------------- */
+/* Grid styles for Days and Time */
+.grid-container3 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr;
+    gap: 10px;
+    height: 85vh;
+}
+
+.DTitems h2 {
+    color: black;
+    box-shadow: 2px 2px 2px 2px #00ADB5;
+    background-color: #CC66DA;
+    border-radius: 5px;
+}
+
+.sub-container1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(7, 1fr);
+    gap: 10px;
+    height: 75vh;
+}
+
+.sub-container2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(6, 1fr);
+    gap: 10px;
+    height: 75vh;
+}
+
+.sub-container3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(10, 1fr);
+    gap: 10px;
+    height: 75vh;
+}
+
+.sub-container4 {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(12, 1fr);
+    gap: 10px;
+    height: 75vh;
+}
+
+.Days,
+.TimeOfDay,
+.TimeUnits,
+.MonthOTY {
+    font-size: large;
+    align-content: center;
+
+    color: #222831;
+    background-color: rgb(252, 232, 212);
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+    border-radius: 10px;
+    box-shadow: 3px 3px #00ADB5;
+
+    transition-property: transform;
+    transition-duration: 0.4s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.Days:hover,
+.TimeOfDay:hover,
+.TimeUnits:hover,
+.MonthOTY:hover {
+    cursor: pointer;
+    transform: scale(1.03);
+    background-color: #00ADB5;
+    color: #EEEEEE;
+    box-shadow: 3px 3px rgb(252, 232, 212);
+}
+
+@media (max-width: 1024px) {
+    .grid-container3 {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .sub-container1, .sub-container2, .sub-container3, .sub-container4 {
+        height: 50vh;
+    }
+}
+
+
+/* Grid and Styles for Family & People page */
+.grid-container4 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: 1fr;
+    gap: 10px;
+
+    height: 85vh;
+}
+
+.FPitems {
+    background-color: #cc66da49;
+    border-radius: 10px;
+}
+
+.IfText {
+    margin: 2px 0 2px 0;
+}
+
+.IF:hover, .EF:hover, .PAY:hover, .CPR:hover, .SR:hover {
+    cursor: pointer;
+    background-color: #EEEEEE;
+    color: black;
+    border-radius: 10px;
+}
+
+@media (max-width: 1024px) {
+    .grid-container4 {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+
+/* Styles for Emotions & Feelings Section*/
+.grid-container5 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+
+    height: 85vh;
+}
+
+.EF-subitems {
+    /* background-color: red; */
+    border-radius: 10px;
+}
+
+#Positive_Emotions {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+
+    background-color: #feb21a4e;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+
+    align-items: center;
+}
+
+.PE {
+    border-radius: 10px;
+    margin: 0 10px 0 10px;
+}
+
+.PE:hover {
+    cursor: pointer;
+    background-color: #FEB21A;
+    box-shadow: 2px 2px #ED3F27;
+}
+
+#Negative_Emotions {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    
+    background-color: #ed3e2757;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1px;
+
+    align-items: center;
+}
+
+.NE {
+    border-radius: 10px;
+    margin: 0 10px 0 10px;
+}
+
+.NE:hover {
+    cursor: pointer;
+    background-color: #ED3F27;
+    box-shadow: 2px 2px #FEB21A;
+}
+
+#Surprise_Shock {
+    grid-row: span 2 / span 2;
+    grid-column-start: 5;
+
+    background-color: #ae75da4f;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1px;
+
+    align-items: center;
+}
+
+.SS {
+    border-radius: 10px;
+    margin: 0 10px 0 10px;
+}
+
+.SS:hover {
+    cursor: pointer;
+    background-color: #AE75DA;
+    box-shadow: 2px 2px #FEB21A;
+}
+
+#Fear_Anxiety {
+    grid-column: span 2 / span 2;
+    grid-row-start: 3;
+
+    background-color: #402e7a48;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    gap: 1px;
+
+    align-items: center;
+}
+
+#Fear_Anxiety:hover {
+    cursor: pointer;
+    background-color: #402E7A;
+    box-shadow: 2px 2px #FEB21A;
+}
+
+.FA {
+    border-radius: 10px;
+    margin: 0 10px 0 10px;
+}
+
+#Affection_Care {
+    grid-column: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 3;
+
+    background-color: #59ac7758;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    gap: 1px;
+
+    align-items: center;
+}
+
+#Affection_Care:hover {
+    cursor: pointer;
+    background-color: #59ac77;  
+    box-shadow: 2px 2px #FEB21A;
+}
+
+.AC {
+    border-radius: 10px;
+    margin: 0 10px 0 10px;
+}
+
+#Disgust_Dislike {
+    grid-column-start: 5;
+    grid-row-start: 3;
+
+    background-color: #9a3f3f51;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    gap: 1px;
+
+    align-items: center;
+}
+
+#Disgust_Dislike:hover {
+    cursor: pointer;
+    background-color: #9a3f3f;
+    box-shadow: 2px 2px #FEB21A;
+}
+
+@media (max-width: 1024px) {
+    .grid-container5 {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #Positive_Emotions,
+    #Negative_Emotions,
+    #Surprise_Shock
+     {
+        grid-column: span 2;
+        grid-row: auto;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+        gap: 10px;
+        align-items: center;
+    }
+
+    #Fear_Anxiety,
+    #Affection_Care,
+    #Disgust_Dislike {
+        grid-column: span 2;
+        grid-row: auto;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        align-items: center;
+    }
+    
+}
+
+
+/* Styles for Colors Section */
+.grid-container6 {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows:1fr 1fr;
+    gap: 10px;
+}
+
+.CBtns {
+    border-radius: 25px;
+    height: 40vh;
+
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+
+    transition-property: transform;
+    transition-duration: 0.4s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.CBtns:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+    box-shadow: 5px 5px #00ADB5;
+}
+
+#Red {
+    background-color: #FF0000;
+}
+
+#Blue {
+    background-color: #0000FF;
+}
+
+#Yellow {
+    background-color: #FFFF00;
+    color: #000000;
+}
+
+#Green {
+    background-color: #008000;
+}
+
+#Orange {
+    background-color: #FFA500;
+}
+
+#Purple {
+    background-color: #800080;
+}
+
+#Black {
+    background-color: #000000;
+}
+
+#White {
+    background-color: #FFFFFF;
+    color: black;
+}
+
+#Brown {
+    background-color: #A52A2A;
+}
+
+#Pink {
+    background-color: #FF69B4;
+    color: #000000;
+}
+
+#Gray {
+    background-color: #808080;
+    color: #000000;
+}
+
+@media (max-width: 1024px) {
+    .grid-container6 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+/* Styles for Food and Drinks Section */
+
+.grid-container7 {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: 1fr;
+    gap: 10px;
+}
+
+.FDTitles {
+    color: #AE75DA;
+}
+
+.FDBtns:hover {
+    cursor: pointer;
+    background-color: lightgray;
+    color: black;
+
+    border-radius: 10px;
+}
+
+@media (max-width: 1024px) {
+    .grid-container7 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+/* Styles for Places and Directions Sections */
+
+.grid-container8 {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+
+    height: 85vh;
+
+}
+
+.CP, .CD {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: 1fr;
+    gap: 10px;
+
+    align-items: center;
+}
+
+.PDBtns {
+    background-color: #80808086;
+    border-radius: 10px;
+    box-shadow: 5px 5px black;
+}
+
+.PDBtns:hover {
+    cursor: pointer;
+    background-color: #0000008d;
+    color: white;
+    box-shadow: 5px 5px white;
+}
+
+@media (max-width: 1024px) {
+    .grid-container8 {
+        grid-template-columns: 1fr 1fr;
+        grid-row: 1fr;
+        gap: 10px;
+    }
+
+    .CP, .CD {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(10, 1fr);
+    }
+}
+
+.grid-container9{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+
+    height: 85vh;
+}
+
+.SLBtns {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: white;
+
+    background-color: #8080807a;
+    border-radius: 10px;
+    box-shadow: 2px 2px black;
+}
+
+.SLBtns:hover {
+    cursor: pointer;
+    color: black;
+    background-color: white;
+}
